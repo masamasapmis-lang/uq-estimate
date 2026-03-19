@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="UQ見積もり">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#007aff">
+  <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAFRElEQVR4nO3dz2scZRzH8c+s2RolmFRqhNocFHMoCkIq2ov2IBJPguBJQdEi+AOPLTbBY0L1HxARb+JJKELBeChoL2L9ebFCiyi0DVIL9kcEjXHHwwTaNNlkZp7ZeWY+eb8uyQ5t9tny7rffWRKaKKaZNI36/Bic+SSJ8bT1PSnxoobIB/sERIx+BhT3YIImZORVcdjVBk3IKKuisKsJmpBRlcCwO8EHIGZUKbCnsKCJGYMQ0FW58U7IqEvBFaT4hCZm1Klgb8WCJmbEUKC7/EETM2LK2V++oIkZTZCjw62DJmY0yRY9hr8PDTTI5kEzndFEm3TZP2hiRpP16XPjoIkZbbBBp+zQsLI+aKYz2uSmXpnQsLI2aKYz2uiGbpnQsHI9aKYz2my1XyY0rBA0rGQ/DcC6ARNMaFghaFghaFghaFjpcEMIJ0xoWCFoWCFoWCFoWCFoWCFoWCFoWCFoWCFoWCFoWCFoWCFoWCFoWCFoWCFoWCFoWCFoWCFoWCFoWCFoWCFoWCFoWCFoWCFoWCFoWCFoWCHoil1+u//jl/ZJ370hffWq9O3r0vMP1Xu27WAo9gG2i+lJ6eA+6YkPpct/S2PD0vEXpHNXpJO/xT6dDyZ0TQ49Jh1ayGKWso+HF6S3DsQ9lxuCrsneu6QfFtde+35RemA8znlcEXRESSKN3Br7FF4IumK9VLpl9U91qCOt9LLPf7ooTe1e+2undkunL9Z7PncEXbFvzktP3p99Pj2ZPZakd05K7z4ljQ5nj8eGpaPT0tEv45zTFe9yVOzN49IHz0hHVm/2XjmWfTzxi7RnVDrxsvRfmu3UknTfnXHO6Srhv6SIZ9ft0oN3S1/8GvskPggaVtihYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYYWgYWUo9gHaLp3T15/+rJ0rPSXdjtKn9+pPSSp7LZnVozFfT9sRdKBT5zXy2RmNvX9K4wcf1h/jI/q3k0hlr8V+PW1H0IHOXdGOf1aU7J/Q0oWr6l64qh2SFHIN5bFDV+CjH7XryAEtLpzRWBXXUF6imTSNfYg2++Q5nf38rEYv/aXuSk96cUqXJKnstWc/1mTM19N2TOhAE6Navm1IvWOntXNiVMv33KHlkGuxX0/bsUMHemSPln6/pu7j9+pat6N0/4SWJCnkGspj5YAVVg5YIWhYIWhYIWhYIWhYIWhYIWhYIWhYIWhYIWhYIWhYIWhYIWhYIWhYIWhY4Rv8c0rn9F7sMySzei32GZqOoIuJGVT0v1BtwMoBKwQNKwQNKwQNK9wUBkpmq/+a6Vz1X3O7YELDChM6ENO0WZjQsELQsMLKEYibwmbpaD5JYh8CqAoTOhDTtFnYoWGFoGGFlSNQyE0h60r1sgnNjSEczCcJE7qYdd9kz5RtFoLOiR9/aofrN4WsHWiz1X55lwNW1gbNlEYb3dAtExpW1gfNlEab3NQrExpWNg6aKY022KDT/hOaqNFkffrcfOUgajTRJl2yQ8PK1kEzpdEkW/SYb0ITNZogR4f5Vw6iRkw5+yu2QxM1YijQXfGbQqJGnQr2FhbnTJoG/X6gn5KDM+xtO6Y1BiGgq/D3oYkaVQrsqdoYWUFQVkWDcTDTlbCRV8X/wg92XSBs9DOgVbW+/Ze4UcP91v/Ign5rfA1UiwAAAABJRU5ErkJggg==">
+  <link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22UQ%20mobile%20%E6%96%99%E9%87%91%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%22%2C%22short_name%22%3A%22UQ%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23f2f2f7%22%2C%22theme_color%22%3A%22%23007aff%22%7D">
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="UQ見積もり">
+<title>UQ 料金見積もり</title>
+
+<style>
+/* ===== 印刷CSS（白黒対応） ===== */
+@media print {
+  @page { size: A4 portrait; margin: 7mm 8mm; }
+  html, body { margin:0; padding:0; background:white; }
+  body * { visibility: hidden; }
+  #printArea, #printArea * { visibility: visible; }
+  #printArea {
+    position: fixed; top: 0; left: 0; width: 190mm;
+    background: white;
+    font-family: 'Hiragino Kaku Gothic ProN','Hiragino Sans','Yu Gothic',sans-serif;
+    color: #000;
+  }
+  .no-print { display: none !important; }
+  .pa-title {
+    font-size: 10pt; font-weight: bold; text-align: center;
+    border-bottom: 1.5pt solid #000; padding-bottom: 2pt; margin-bottom: 5pt; letter-spacing: 1px;
+  }
+  .pa-section-box {
+    border: 1pt solid #000; border-radius: 1pt;
+    margin-bottom: 4pt; overflow: hidden;
+  }
+  .pa-section-title {
+    font-size: 8.5pt; font-weight: bold;
+    padding: 1.5pt 6pt; background: #ddd;
+    border-bottom: 0.5pt solid #000;
+    display: flex; align-items: center; gap: 6pt;
+  }
+  .pa-section-sub { font-size: 6pt; color: #333; font-weight: normal; }
+  .pa-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+  .pa-table td {
+    padding: 2pt 5pt; border-bottom: 0.5pt solid #aaa;
+    vertical-align: middle; overflow: hidden;
+  }
+  .pa-table tr:last-child td { border-bottom: none; }
+
+  /* flex行レイアウト（テーブル廃止） */
+  .pa-row {
+    display: flex; justify-content: space-between; align-items: baseline;
+    padding: 2pt 6pt; border-bottom: 0.3pt solid #ddd;
+  }
+  .pa-row-label { flex: 1; font-size: 8.5pt; font-weight: bold; }
+  .pa-row-price { font-size: 8.5pt; font-weight: bold; text-align: right; white-space: nowrap; min-width: 48pt; }
+  .pa-total-row { background: #ebebeb; border-top: 0.5pt solid #000; border-bottom: none !important; padding: 2pt 6pt; }
+  .pa-total-row .pa-row-label { font-size: 8.5pt; font-weight: bold; }
+  .pa-total-row .pa-total-amt  { font-size: 8.5pt; font-weight: bold; text-align: right; white-space: nowrap; min-width: 48pt; }
+  /* 旧テーブルCSS（互換） */
+  .pa-table { display: none !important; }
+
+  .pa-col-label { font-size: 8.5pt; font-weight: bold; }
+  .pa-col-desc { font-size: 5.5pt; color: #555; margin-left: 2pt; font-weight: normal; }
+  .pa-col-price {
+    font-size: 8.5pt; font-weight: bold;
+    width: 52pt; text-align: right; white-space: nowrap;
+  }
+  .pa-col-badge {
+    width: 92pt; text-align: left; padding-left: 6pt;
+  }
+  /* かけ放題バッジ（枠なし・太字のみ） */
+  .pa-call-badge {
+    font-size: 8pt; font-weight: bold; color: #000;
+    white-space: nowrap; display: inline-block;
+  }
+  .pa-call-badge-hidden { display: none !important; }
+  /* 合計行 */
+  .pa-total-row td {
+    background: #eee; border-top: 1.5pt solid #000 !important;
+    border-bottom: none !important; padding: 3pt 6pt;
+  }
+  .pa-total-label { font-size: 8.5pt; font-weight: bold; }
+  .pa-total-amt   {
+    font-size: 8.5pt; font-weight: bold;
+    text-align: right; white-space: nowrap;
+  }
+  .pa-warn {
+    margin-top: 3pt; padding: 3pt 6pt; border: 0.5pt solid #888;
+    font-size: 6.5pt; line-height: 1.4; color: #333;
+  }
+  .pa-warn-title { font-weight: bold; }
+  /* ===== 外すオプション（1ページ内） ===== */
+  #cancelSection { display: block !important; margin-top: 4pt; }
+  .ca-page-title {
+    font-size: 8.5pt; font-weight: bold;
+    padding: 1.5pt 6pt; background: #ddd !important; -webkit-print-color-adjust: exact;
+    border-bottom: 0.5pt solid #888; margin-bottom: 2pt;
+  }
+  .ca-plan-label {
+    font-size: 7pt; font-weight: bold; color: #fff;
+    background: #0066cc !important; -webkit-print-color-adjust: exact;
+    display: inline-block; padding: 0.5pt 5pt; margin-bottom: 2pt;
+  }
+  .ca-table { width: 100%; border-collapse: collapse; }
+  .ca-th { font-size: 8pt; font-weight: bold; background: #ddd !important;
+    -webkit-print-color-adjust: exact; padding: 2pt 5pt;
+    text-align: left; border: 0.5pt solid #888; }
+  .ca-td-name   { font-size: 7.5pt; font-weight: bold; padding: 2pt 5pt; border: 0.5pt solid #ccc; white-space: nowrap; }
+  .ca-td-month  { font-size: 7.5pt; padding: 2pt 5pt; border: 0.5pt solid #ccc; text-align: center; white-space: nowrap; }
+  .ca-td-period { font-size: 7.5pt; padding: 2pt 5pt; border: 0.5pt solid #ccc; }
+  .ca-note      { font-size: 6pt; color: #555; margin-top: 2pt; }
+
+}
+
+/* ===== 画面共通 ===== */
+* { box-sizing: border-box; margin:0; padding:0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+  background: #f2f2f7; color: #1c1c1e; padding-bottom: 40px;
+}
+header {
+  background: linear-gradient(135deg,#007aff,#0055d4);
+  color:white; padding:16px 20px 14px;
+  position:sticky; top:0; z-index:100;
+  box-shadow:0 2px 8px rgba(0,0,0,0.15);
+}
+header h1 { font-size:20px; font-weight:700; }
+header p  { font-size:12px; opacity:.85; margin-top:2px; }
+.card {
+  background:white; border-radius:14px;
+  margin:14px 16px 0; overflow:hidden;
+  box-shadow:0 1px 4px rgba(0,0,0,0.08);
+}
+.card-header {
+  background:#f2f2f7; padding:10px 16px;
+  font-size:13px; font-weight:600; color:#6e6e73;
+  text-transform:uppercase; letter-spacing:.5px;
+}
+.row {
+  display:flex; align-items:center;
+  padding:13px 16px; border-bottom:1px solid #f2f2f7; gap:10px;
+}
+.row:last-child { border-bottom:none; }
+.row label { font-size:15px; flex:1; }
+.row label small { display:block; font-size:12px; color:#8e8e93; margin-top:2px; }
+select, input[type="number"], input[type="date"] {
+  border:1px solid #d1d1d6; border-radius:8px;
+  padding:7px 10px; font-size:15px; background:white; color:#1c1c1e;
+}
+select { min-width:160px; }
+input[type="number"] { width:100px; }
+input[type="date"]   { width:160px; }
+.toggle-row {
+  display:flex; align-items:center;
+  padding:10px 16px; border-bottom:1px solid #f2f2f7; gap:10px;
+}
+.toggle-label { font-size:14px; flex:1; }
+.toggle-label small { display:block; font-size:11px; color:#8e8e93; margin-top:1px; }
+.toggle { position:relative; width:44px; height:26px; flex-shrink:0; }
+.toggle input { opacity:0; width:0; height:0; }
+.slider {
+  position:absolute; cursor:pointer; top:0; left:0; right:0; bottom:0;
+  background:#d1d1d6; border-radius:26px; transition:.3s;
+}
+.slider:before {
+  position:absolute; content:""; height:22px; width:22px;
+  left:2px; bottom:2px; background:white; border-radius:50%; transition:.3s;
+  box-shadow:0 1px 3px rgba(0,0,0,0.25);
+}
+input:checked + .slider { background:#34c759; }
+input:checked + .slider:before { transform:translateX(18px); }
+.btn {
+  display:block; margin:14px 16px 0; padding:15px; border:none;
+  border-radius:12px; font-size:17px; font-weight:600;
+  width:calc(100% - 32px); cursor:pointer;
+}
+.btn:active { opacity:.85; }
+.btn-blue   { background:#007aff; color:white; }
+.btn-green  { background:#34c759; color:white; }
+.btn-orange { background:#ff9500; color:white; }
+.hidden { display:none !important; }
+
+/* 結果カード */
+.result-month-header {
+  background:linear-gradient(135deg,#007aff,#0055d4);
+  color:white; padding:12px 16px;
+}
+.result-month-header h2 { font-size:18px; font-weight:700; }
+.result-month-header .sub { font-size:12px; opacity:.85; margin-top:2px; }
+.fee-row {
+  display:flex; align-items:center;
+  padding:11px 16px; border-bottom:1px solid #f2f2f7; gap:8px;
+}
+.fee-row .icon   { font-size:20px; flex-shrink:0; }
+.fee-row .info   { flex:1; }
+.fee-row .info .name { font-size:15px; font-weight:500; }
+.fee-row .info .note { font-size:12px; color:#007aff; margin-top:1px; }
+.fee-row .amount { font-size:16px; font-weight:600; white-space:nowrap; }
+.fee-row .badge  {
+  font-size:12px; font-weight:800; color:#111;
+  white-space:nowrap; flex-shrink:0;
+}
+.amt-free   { color:#34c759; }
+.amt-normal { color:#1c1c1e; }
+.total-row {
+  display:flex; align-items:center; padding:14px 16px;
+  background:#fff5f5; border-top:2px solid #ff3b30;
+}
+.total-row .label { flex:1; font-size:17px; font-weight:700; }
+.total-row .value { font-size:22px; font-weight:700; color:#ff3b30; white-space:nowrap; }
+.warning-box {
+  background:#fff8ed; border-left:4px solid #ff9500; padding:10px 16px;
+}
+.warning-box .warn-title { font-weight:700; color:#ff9500; font-size:13px; margin-bottom:4px; }
+.warning-box p { font-size:12px; color:#6e4e00; line-height:1.6; }
+
+/* 印刷プレビュー */
+#previewScreen {
+  position:fixed; top:0; left:0; width:100%; height:100%;
+  background:#525659; z-index:200; overflow-y:auto; display:none;
+}
+#previewScreen.active { display:block; }
+.preview-toolbar {
+  background:#323639; color:white;
+  padding:12px 16px; display:flex; align-items:center; gap:10px;
+  position:sticky; top:0; z-index:10; box-shadow:0 2px 6px rgba(0,0,0,0.4);
+}
+.preview-toolbar h2 { font-size:15px; font-weight:700; flex:1; }
+.back-btn {
+  background:rgba(255,255,255,0.12); border:1px solid rgba(255,255,255,0.25);
+  color:white; padding:6px 12px; border-radius:8px; font-size:14px; font-weight:600; cursor:pointer;
+}
+.print-btn-toolbar {
+  background:#34c759; border:none; color:white;
+  padding:8px 14px; border-radius:8px; font-size:14px; font-weight:700; cursor:pointer;
+}
+.a4-outer {
+  display:flex; justify-content:center;
+  padding:16px 0 32px; overflow-x:hidden;
+}
+.a4-scale-wrap { transform-origin: top center; }
+
+/* A4シート */
+#printArea {
+  width: 794px; min-height: 1123px;
+  background: white; padding: 34px 44px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.5);
+  font-family: 'Hiragino Kaku Gothic ProN','Hiragino Sans','Yu Gothic',sans-serif;
+  color: #111;
+}
+.pa-title {
+  font-size: 20px; font-weight: bold; text-align: center;
+  border-bottom: 2px solid #000; padding-bottom: 6px; margin-bottom: 12px; letter-spacing: 3px;
+}
+.pa-section-box {
+  border: 1.5px solid #000; border-radius: 4px;
+  margin-bottom: 10px; overflow: hidden;
+}
+.pa-section-title {
+  font-size: 14px; font-weight: bold;
+  padding: 5px 10px; background: #ddd;
+  border-bottom: 1.5px solid #000;
+  display: flex; align-items: center; gap: 8px;
+}
+.pa-section-sub { font-size: 11px; color: #444; font-weight: normal; }
+
+/* テーブル：4列（ラベル／金額／バッジ） */
+.pa-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.pa-table td {
+  padding: 5px 8px; border-bottom: 1px dotted #aaa; vertical-align: middle;
+}
+.pa-table tr:last-child td { border-bottom: none; }
+.pa-col-label { font-size: 14px; font-weight: bold; }
+.pa-col-desc { font-size: 10px; color: #555; margin-left: 4px; font-weight: normal; }
+.pa-col-price {
+  width: 90px; font-size: 14px; font-weight: bold;
+  text-align: right; white-space: nowrap;
+}
+.pa-col-badge {
+  width: 155px; text-align: left; padding-left: 8px;
+}
+/* かけ放題バッジ（画面・白黒風） */
+.pa-call-badge {
+  display: inline-block;
+  font-size: 12px; font-weight: 800; color: #111;
+  border: 1.5px solid #111; padding: 1px 7px; border-radius: 3px;
+  white-space: nowrap; letter-spacing: 0.3px;
+}
+.pa-call-badge-hidden { display: none !important; }
+
+/* 合計行 */
+.pa-total-row td {
+  background: #ebebeb; border-top: 2px solid #000 !important;
+  border-bottom: none !important; padding: 6px 8px;
+}
+.pa-total-label { font-size: 14px; font-weight: bold; }
+.pa-total-amt   {
+  font-size: 18px; font-weight: bold;
+  text-align: right; white-space: nowrap;
+}
+
+.pa-warn {
+  margin-top: 10px; padding: 8px 12px;
+  border: 1px solid #888; font-size: 11px; line-height: 1.9; color: #333;
+}
+.pa-warn-title { font-weight: bold; margin-right: 4px; }
+
+.preview-btns {
+  display:flex; flex-direction:column; gap:10px;
+  padding:16px; background:#323639;
+}
+.preview-btns .btn { margin:0; width:100%; }
+
+/* 吹き出し */
+.pa-callout {
+  display: inline-block; position: relative;
+  border: 1px solid #555; border-radius: 3px;
+  padding: 2px 7px; font-size: 11px; margin-left: 8px;
+  white-space: nowrap;
+}
+.pa-callout::before {
+  content: ''; position: absolute;
+  left: -7px; top: 50%; transform: translateY(-50%);
+  border-width: 4px 6px 4px 0;
+  border-style: solid;
+  border-color: transparent #555 transparent transparent;
+}
+@media print {
+  .pa-callout {
+    border: 0.5pt solid #333; border-radius: 2pt;
+    padding: 1pt 5pt; font-size: 8.5pt; margin-left: 6pt;
+    white-space: nowrap;
+  }
+  .pa-callout::before {
+    left: -6pt; border-width: 3pt 5pt 3pt 0;
+    border-color: transparent #333 transparent transparent;
+  }
+}
+
+/* ===== 外すオプション セクション（画面） ===== */
+#cancelSection { margin-top: 8px; }
+.cancel-page-sep {
+  margin: 10px 0 6px;
+  text-align: center; font-size: 11px; color: #888;
+  border-top: 2px dashed #bbb; padding-top: 6px;
+}
+.ca-page-title {
+  font-size: 14px; font-weight: bold;
+  padding: 5px 10px; background: #ddd;
+  border-bottom: 1.5px solid #888; margin-bottom: 4px;
+}
+.ca-plan-label {
+  font-size: 12px; font-weight: bold; color: #fff;
+  background: #0066cc; display: inline-block;
+  padding: 2px 12px; border-radius: 3px; margin-bottom: 8px;
+}
+.ca-table { width: 100%; border-collapse: collapse; margin-bottom: 6px; }
+.ca-th {
+  font-size: 10px; font-weight: bold; background: #ddd;
+  padding: 3px 7px; text-align: left; border: 1px solid #aaa;
+}
+.ca-td-name { font-size: 11px; font-weight: bold; padding: 4px 7px; border: 1px solid #ddd; white-space: nowrap; }
+.ca-td-month { font-size: 11px; padding: 4px 7px; border: 1px solid #ddd; text-align: center; white-space: nowrap; }
+.ca-td-period { font-size: 11px; padding: 4px 7px; border: 1px solid #ddd; }
+.ca-note { font-size: 9px; color: #666; margin-top: 4px; }
+
+
+@media (display-mode: standalone) {
+  body { padding-top: env(safe-area-inset-top); padding-bottom: env(safe-area-inset-bottom); }
+  header { padding-top: calc(16px + env(safe-area-inset-top)); }
+}
+
+</style>
+</head>
+<body>
+
+<!-- ===== 入力画面 ===== -->
+<div id="mainScreen">
+  <header>
+    <h1>📱 UQ 料金見積もり</h1>
+    <p>ステップ1：初月費用</p>
+  </header>
+
+  <div class="card">
+    <div class="card-header">📋 契約情報</div>
+    <div class="row">
+      <label>契約日</label>
+      <input type="date" id="contractDate">
+    </div>
+    <div class="row">
+      <label>プラン選択</label>
+      <select id="plan" onchange="onPlanChange()">
+        <option value="comicomi">コミコミプラン</option>
+        <option value="tokutoku">トクトクプラン</option>
+      </select>
+    </div>
+    <div class="row hidden" id="dataRow">
+      <label>データ容量<small>トクトクプランのみ</small></label>
+      <select id="dataOption">
+        <option value="2948">5GB（2,948円/月）</option>
+        <option value="4048">30GB（4,048円/月）</option>
+      </select>
+    </div>
+    <div class="row">
+      <label>端末</label>
+      <select id="deviceType" onchange="onDeviceChange()">
+        <option value="sim">SIMのみ</option>
+        <option value="android">Android端末</option>
+        <option value="iphone">iPhone</option>
+      </select>
+    </div>
+    <div class="row hidden" id="androidRow">
+      <label>故障紛失サポート<small>990円/月</small></label>
+      <input type="hidden" id="androidProtection" value="990">
+    </div>
+    <div class="row hidden" id="iphoneRow">
+      <label>故障紛失サポート<small>iPhone機種により異なる</small></label>
+      <input type="number" id="iphoneProtection" placeholder="例:1870">
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">📞 かけ放題オプション</div>
+    <div id="callComicomi">
+      <div class="row">
+        <label>24時間かけ放題追加<small>コミコミは10分間かけ放題が標準込み</small></label>
+        <select id="callComicomiSel">
+          <option value="0">なし（10分間込み）</option>
+          <option value="1100">24時間 +1,100円</option>
+        </select>
+      </div>
+    </div>
+    <div id="callTokutoku" class="hidden">
+      <div class="row">
+        <label>かけ放題プラン</label>
+        <select id="callTokutokuSel">
+          <option value="0|none">なし（30秒22円）</option>
+          <option value="880|min10">10分間かけ放題（880円）</option>
+          <option value="660|min60">かけ方60・60分間（660円）</option>
+          <option value="1980|unlimited">24時間かけ放題（1,980円）</option>
+        </select>
+      </div>
+      <div class="toggle-row">
+        <div class="toggle-label">60歳以上割引<small>24時間かけ放題が880円に</small></div>
+        <label class="toggle">
+          <input type="checkbox" id="isOver60" onchange="onOver60Change()">
+          <span class="slider"></span>
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" id="discountCard">
+    <div class="card-header">💡 割引情報（トクトクプランのみ）</div>
+    <div class="row">
+      <label>でんき・光割引<small>-1,100円/月</small></label>
+      <select id="denkiType" style="flex:1;padding:8px;border-radius:8px;border:1px solid #ddd;font-size:14px;">
+        <option value="none">なし</option>
+        <option value="denki">でんき割（auでんき）</option>
+        <option value="hikari">光割（auひかり）</option>
+      </select>
+    </div>
+    <div class="toggle-row">
+      <div class="toggle-label">auペイカード割引<small>auペイカード支払いで-220円/月</small></div>
+      <label class="toggle">
+        <input type="checkbox" id="auPayDiscount">
+        <span class="slider"></span>
+      </label>
+    </div>
+    <!-- 後方互換のための非表示チェックボックス -->
+    <input type="checkbox" id="denkiDiscount" style="display:none;">
+  </div>
+
+  <div class="card" id="under40Card" style="display:none;">
+    <div class="card-header">🎂 UQサンキュー応援割（コミコミのみ）</div>
+    <div class="toggle-row">
+      <div class="toggle-label">39歳以下<small>1年間 -550円/月（UQサンキュー応援割）</small></div>
+      <label class="toggle"><input type="checkbox" id="under40"><span class="slider"></span></label>
+    </div>
+    <input type="hidden" id="under40Amt" value="550">
+  </div>
+
+  <button class="btn btn-blue" onclick="calculate()">✅ 見積もりを計算する</button>
+
+  <!-- 結果カード -->
+  <div class="card hidden" id="resultCard" style="margin-top:14px;">
+    <div class="result-month-header">
+      <h2 id="r-month">〇月 引き落とし</h2>
+      <div class="sub" id="r-sub"></div>
+    </div>
+    <!-- 事務手数料 -->
+    <div class="fee-row">
+      <div class="icon">📄</div>
+      <div class="info"><div class="name">事務手数料</div><div class="note">初回のみ</div></div>
+      <div class="amount amt-normal">3,850円</div>
+    </div>
+    <!-- 通信費 -->
+    <div class="fee-row">
+      <div class="icon">📶</div>
+      <div class="info"><div class="name">通信費（日割り）</div><div class="note" id="r-commNote"></div></div>
+      <div class="amount amt-normal" id="r-commAmount"></div>
+      <div class="badge hidden" id="r-callBadge"></div>
+    </div>
+    <!-- 増量オプション -->
+    <div class="fee-row">
+      <div class="icon">📦</div>
+      <div class="info"><div class="name">増量オプション</div><div class="note">半年無料・毎月5GB増量・以後550円/月</div></div>
+      <div class="amount amt-free">0円</div>
+    </div>
+    <!-- ポンタパス -->
+    <div class="fee-row hidden" id="r-pontaRow">
+      <div class="icon">🦁</div>
+      <div class="info"><div class="name">ポンタパス</div><div class="note">初月無料・翌月548円・ローソン等特典</div></div>
+      <div class="amount amt-free">0円</div>
+    </div>
+    <!-- 故障紛失サポート -->
+    <div class="fee-row hidden" id="r-protectRow">
+      <div class="icon">🛡️</div>
+      <div class="info"><div class="name">故障紛失サポート（日割り）</div><div class="note">故障・紛失・水濡れ・盗難対応</div></div>
+      <div class="amount amt-normal" id="r-protectAmount"></div>
+    </div>
+    <div class="total-row">
+      <div class="label">合　計</div>
+      <div class="value" id="r-total"></div>
+    </div>
+    <div class="warning-box">
+      <p class="warn-title">⚠️ ご注意</p>
+      <p>・通話料が発生すると料金が変わります</p>
+      <p id="r-warnCall" class="hidden">・かけ放題でも市外局番への発信は有料です</p>
+    </div>
+  </div>
+
+  <!-- 2ヶ月目以降カード -->
+  <div class="card hidden" id="result2Card" style="margin-top:14px;">
+    <div class="result-month-header" style="background:linear-gradient(135deg,#5856d6,#3634a3);">
+      <h2>2ヶ月目以降（通常月）</h2>
+      <div class="sub" id="r2-sub"></div>
+    </div>
+    <!-- 通信費 -->
+    <div class="fee-row">
+      <div class="icon">📶</div>
+      <div class="info">
+        <div class="name">通信費</div>
+        <div class="note" id="r2-planNote"></div>
+      </div>
+      <div class="amount amt-normal" id="r2-commBase"></div>
+    </div>
+    <div class="fee-row hidden" id="r2-denkiRow">
+      <div class="icon">⚡</div>
+      <div class="info"><div class="name">でんき/光割引</div><div class="note">毎月適用</div></div>
+      <div class="amount" style="color:#34c759;">-1,100円</div>
+    </div>
+    <!-- オプション -->
+    <div class="fee-row">
+      <div class="icon">📦</div>
+      <div class="info"><div class="name">増量オプション</div><div class="note">半年無料・以後550円/月</div></div>
+      <div class="amount amt-free">0円</div>
+    </div>
+    <div class="fee-row hidden" id="r2-pontaRow">
+      <div class="icon">🦁</div>
+      <div class="info"><div class="name">ポンタパス</div><div class="note">ローソン割引・セキュリティ等220サービス</div></div>
+      <div class="amount amt-normal">548円</div>
+    </div>
+    <div class="fee-row hidden" id="r2-protectRow">
+      <div class="icon">🛡️</div>
+      <div class="info"><div class="name">故障紛失サポート</div><div class="note">故障・紛失・水濡れ・盗難対応</div></div>
+      <div class="amount amt-normal" id="r2-protectAmount"></div>
+    </div>
+    <div class="total-row">
+      <div class="label">合　計</div>
+      <div class="value" id="r2-total"></div>
+    </div>
+
+  </div>
+
+  <button class="btn btn-orange hidden" id="previewBtn" onclick="openPreview()" style="margin-top:10px;">
+    🖨️ 印刷プレビューを確認する
+  </button>
+</div>
+
+<!-- ===== 印刷プレビュー画面 ===== -->
+<div id="previewScreen">
+  <div class="preview-toolbar no-print">
+    <button class="back-btn" onclick="closePreview()">← 戻る</button>
+    <h2>印刷プレビュー（A4）</h2>
+    <button class="print-btn-toolbar" onclick="window.print()">🖨️ 印刷</button>
+  </div>
+
+  <div class="a4-outer">
+    <div class="a4-scale-wrap" id="scaleWrap">
+      <div id="printArea">
+        <div class="pa-title">UQ mobile 料金見積もり</div>
+
+        <div class="pa-section-box">
+          <div class="pa-section-title">
+            <span id="pt-month-title">〇月 引き落とし（初月）</span>
+            <span class="pa-section-sub" id="pt-month-sub"></span>
+          </div>
+
+          <!-- 2列テーブル：ラベル+説明 | 金額 -->
+          <table class="pa-table">
+            <colgroup>
+              <col><!-- ラベル+説明（残り全部） -->
+              <col style="width:90px"><!-- 金額 -->
+            </colgroup>
+            <tr>
+              <td class="pa-col-label">事務手数料<span class="pa-col-desc">（初回のみ）</span></td>
+              <td class="pa-col-price">3,850円</td>
+            </tr>
+            <tr>
+              <td class="pa-col-label">通信費（日割り）<span class="pa-call-badge pa-call-badge-hidden" id="pt-callBadge"></span></td>
+              <td class="pa-col-price" id="pt-commAmount"></td>
+            </tr>
+            <tr>
+              <td class="pa-col-label">　増量オプション：　<span class="pa-col-desc">半年無料・5GB増量・以後550円/月</span></td>
+              <td class="pa-col-price">0円</td>
+            </tr>
+            <tr class="hidden" id="pt-pontaRow">
+              <td class="pa-col-label">　ポンタパス：　<span class="pa-col-desc">初月無料・翌月548円・<span style="white-space:nowrap">ローソン等特典</span></span></td>
+              <td class="pa-col-price">0円</td>
+            </tr>
+            <tr class="hidden" id="pt-protectRow">
+              <td class="pa-col-label">　故障紛失サポート（日割り）：　<span class="pa-col-desc">故障・紛失・水濡れ・盗難対応</span></td>
+              <td class="pa-col-price" id="pt-protectAmount"></td>
+            </tr>
+            <tr class="pa-total-row">
+              <td class="pa-total-label">合　計</td>
+              <td class="pa-total-amt" id="pt-total"></td>
+            </tr>
+          </table>
+        </div>
+
+        <!-- 動的フェーズセクション -->
+        <div id="dynamicPhases"></div>
+
+        <div class="pa-warn">
+          <span class="pa-warn-title">⚠️ ご注意</span>
+          通話料が発生すると料金が変わります。<span id="pt-warnCall" class="pa-call-badge-hidden">　かけ放題でも市外局番への発信は有料です。</span>
+        </div>
+
+        <!-- ===== 2ページ目：外すオプション ===== -->
+        <div id="cancelSection" class="hidden">
+
+          <div id="cancelContent"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="preview-btns no-print">
+    <button class="btn btn-green" onclick="window.print()">🖨️ この内容で印刷する</button>
+    <button class="btn btn-blue" onclick="closePreview()">← 戻って修正する</button>
+  </div>
+</div>
+
+<script>
+
+if('serviceWorker' in navigator){
+  const sw = `
+self.addEventListener('install',e=>{self.skipWaiting();});
+self.addEventListener('activate',e=>{e.waitUntil(clients.claim());});
+self.addEventListener('fetch',e=>{
+  e.respondWith(
+    caches.match(e.request).then(r=>r||fetch(e.request).then(res=>{
+      return caches.open('uq-v1').then(c=>{c.put(e.request,res.clone());return res;});
+    }))
+  );
+});
+`;
+  const blob=new Blob([sw],{type:'application/javascript'});
+  navigator.serviceWorker.register(URL.createObjectURL(blob))
+    .catch(()=>{});
+}
+
+window.onload = function() {
+  const t = new Date();
+  document.getElementById('contractDate').value =
+    t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
+  onPlanChange();
+};
+window.addEventListener('resize', scaleA4);
+
+function scaleA4() {
+  const wrap=document.getElementById('scaleWrap'), outer=document.querySelector('.a4-outer');
+  if(!wrap||!outer) return;
+  const scale=Math.min(1,(outer.clientWidth-8)/794);
+  wrap.style.transform='scale('+scale+')'; wrap.style.transformOrigin='top center';
+  wrap.style.width='794px';
+  const h=document.getElementById('printArea').offsetHeight*scale;
+  wrap.style.height=h+'px'; outer.style.minHeight=(h+40)+'px';
+}
+function onPlanChange() {
+  const p=document.getElementById('plan').value;
+  tog('dataRow',p!=='tokutoku'); tog('callComicomi',p!=='comicomi'); tog('callTokutoku',p!=='tokutoku');
+  tog('discountCard', p!=='tokutoku');
+  if(p==='comicomi'){ document.getElementById('denkiType').value='none'; document.getElementById('denkiDiscount').checked=false; document.getElementById('auPayDiscount').checked=false; }
+  // コミコミ全般でunder40表示
+  document.getElementById('under40Card').style.display = (p==='comicomi') ? '' : 'none';
+  if(p!=='comicomi') document.getElementById('under40').checked = false;
+}
+function onDeviceChange() {
+  const d=document.getElementById('deviceType').value;
+  tog('iphoneRow', d!=='iphone');
+  tog('androidRow', d!=='android');
+}
+function onOver60Change() {
+  const o=document.getElementById('isOver60').checked;
+  for(let opt of document.getElementById('callTokutokuSel').options)
+    if(opt.value.includes('unlimited')){ opt.value=(o?'880':'1980')+'|unlimited'; opt.text='24時間かけ放題（'+(o?'880':'1,980')+'円）'; }
+}
+function fmt(n){ return n.toLocaleString('ja-JP')+'円'; }
+function pr(m,r,t){ return Math.round(m*r/t); }
+function dim(y,m){ return new Date(y,m,0).getDate(); }
+
+let R={};
+function calculate() {
+  const ds=document.getElementById('contractDate').value;
+  if(!ds){ alert('契約日を入力してください'); return; }
+  const [y,m,d]=ds.split('-').map(Number);
+  const tot=dim(y,m), rem=tot-d+1, pm=m===12?1:m+1;
+  const plan=document.getElementById('plan').value, dev=document.getElementById('deviceType').value;
+  let base=plan==='comicomi'?3824:parseInt(document.getElementById('dataOption').value);
+  let callFee=0, callLabel='', callNote='';
+  if(plan==='comicomi'){
+    callFee=parseInt(document.getElementById('callComicomiSel').value);
+    callLabel=callFee>0?'24時間かけ放題付き':'10分間かけ放題込み';
+    callNote=callFee>0?'（24時間かけ放題付き）':'（10分間かけ放題込み）';
+  } else {
+    const sv=document.getElementById('callTokutokuSel').value.split('|'); callFee=parseInt(sv[0]);
+    const ml={none:'',min10:'10分間かけ放題付き',min60:'かけ方60付き',unlimited:'24時間かけ放題付き'};
+    const mn={none:'（日割り）',min10:'（10分間かけ放題付き）',min60:'（かけ方60付き）',unlimited:'（24時間かけ放題付き）'};
+    callLabel=ml[sv[1]]; callNote=mn[sv[1]];
+  }
+  const dc=pr(base+callFee,rem,tot);
+  const sp=plan==='tokutoku', sh=dev!=='sim';
+  const pm2=dev==='android'?(parseInt(document.getElementById('androidProtection').value)||726):(dev==='iphone'?(parseInt(document.getElementById('iphoneProtection').value)||0):0);
+  const dh=sh?pr(pm2,rem,tot):0;
+  const total=3850+dc+(sh?dh:0);
+  R={pm,rem,tot,dc,callLabel,callNote,sp,sh,dh,total,m,d};
+
+  set('r-month',pm+'月 引き落とし');
+  set('r-sub',m+'月'+d+'日契約　'+rem+'日分 / '+tot+'日（'+m+'月ご利用分）');
+  // かけ放題バッジ（画面）
+  const rb=document.getElementById('r-callBadge');
+  if(callLabel){ rb.textContent='📞 '+callLabel; rb.classList.remove('hidden'); }
+  else { rb.classList.add('hidden'); }
+  set('r-commNote',callNote||'（日割り）'); set('r-commAmount',fmt(dc));
+  tog('r-pontaRow',!sp); tog('r-protectRow',!sh); set('r-protectAmount',fmt(dh));
+  set('r-total',fmt(total));
+  // かけ放題の注意文
+  const hasCall = callLabel !== '';
+  tog('r-warnCall', !hasCall);
+  // ===== 2ヶ月目計算 =====
+  const denkiType = plan!=='comicomi' ? (document.getElementById('denkiType').value||'none') : 'none';
+  const denki = denkiType !== 'none';
+  document.getElementById('denkiDiscount').checked = denki;
+  const aupay = plan!=='comicomi' && document.getElementById('auPayDiscount').checked;
+  const discount = (denki ? -1100 : 0) + (aupay ? -220 : 0);
+  const comm2 = base + callFee + discount;
+  const pm2monthly = dev==='android'?(parseInt(document.getElementById('androidProtection').value)||726):(dev==='iphone'?(parseInt(document.getElementById('iphoneProtection').value)||0):0);
+  const total2 = comm2 + 0 + (sp?548:0) + (sh?pm2monthly:0); // 増量0円(半年無料)
+  // GB・通話説明
+  const gbMap = {comicomi:'35GB', tokutoku5:'5GB', tokutoku30:'30GB'};
+  const gbKey = plan==='comicomi'?'comicomi':(document.getElementById('dataOption').value==='2948'?'tokutoku5':'tokutoku30');
+  const talkMap = {none:'通話:30秒22円', min10:'通話:10分かけ放題', min60:'通話:60分660円/以後30秒22円', unlimited:'通話:24時間かけ放題'};
+  const talkKey = plan==='comicomi'?(callFee>0?'unlimited':'min10'):(document.getElementById('callTokutokuSel').value.split('|')[1]);
+  // 割引メモ
+  const discountParts = [];
+  if(denki) discountParts.push('でんき/光割引 -1,100円');
+  if(aupay) discountParts.push('auペイカード割引 -220円');
+  R.discountNote = discountParts.length ? '※ 割引適用：'+discountParts.join('　') : '';
+  R.pm = parseInt(document.getElementById('contractDate').value.split('-')[1]||'3') + 1; if(R.pm>12) R.pm=1;
+  R.denkiType=denkiType; R.plan=plan; R.dev=dev; R.denki=denki; R.aupay=aupay; R.comm2=comm2; R.total2=total2;
+  R.callout=plan==='comicomi'?'コミコミ / '+gbMap[gbKey]+' / '+talkMap[talkKey]
+           :'トクトク / '+gbMap[gbKey]+' / '+talkMap[talkKey];
+  R.pm2monthly=pm2monthly;
+  // 画面更新
+  set('r2-sub', 'プラン料金＋オプション（通常月）');
+  set('r2-planNote', plan==='comicomi'?'コミコミ '+gbMap[gbKey]+' | '+talkMap[talkKey]:'トクトク '+gbMap[gbKey]+' | '+talkMap[talkKey]);
+  set('r2-commBase', fmt(base+callFee));
+  tog('r2-denkiRow', !denki);
+  tog('r2-pontaRow', !sp);
+  tog('r2-protectRow', !sh); set('r2-protectAmount', fmt(pm2monthly));
+  set('r2-total', fmt(total2));
+
+  show('result2Card'); show('resultCard'); show('previewBtn');
+  setTimeout(()=>document.getElementById('resultCard').scrollIntoView({behavior:'smooth'}),100);
+}
+
+function openPreview() {
+  set('pt-month-title', R.pm+'月 引き落とし（初月）');
+  set('pt-month-sub', R.m+'月'+R.d+'日契約・'+R.rem+'日分 / '+R.tot+'日（'+R.m+'月ご利用分）');
+  const pb = document.getElementById('pt-callBadge');
+  if(R.callLabel){ pb.textContent='📞 '+R.callLabel; pb.classList.remove('pa-call-badge-hidden'); }
+  else { pb.classList.add('pa-call-badge-hidden'); }
+  set('pt-commAmount', fmt(R.dc));
+  tog('pt-pontaRow', !R.sp); tog('pt-protectRow', !R.sh); set('pt-protectAmount', fmt(R.dh));
+  set('pt-total', fmt(R.total));
+  const pw = document.getElementById('pt-warnCall');
+  if(pw){ if(R.callLabel){ pw.classList.remove('pa-call-badge-hidden'); } else { pw.classList.add('pa-call-badge-hidden'); } }
+  document.getElementById('dynamicPhases').innerHTML = generatePhases(R);
+  buildCancelSection();
+  document.getElementById('previewScreen').classList.add('active');
+  window.scrollTo(0,0); setTimeout(scaleA4,100);
+}
+function closePreview(){ document.getElementById('previewScreen').classList.remove('active'); }
+function set(id,v){ document.getElementById(id).textContent=v; }
+function tog(id,h){ document.getElementById(id).classList.toggle('hidden',h); }
+function show(id){ document.getElementById(id).classList.remove('hidden'); }
+
+
+// ===== フェーズ生成 =====
+function mNum(base, offset) {
+  return ((base - 1 + offset) % 12 + 12) % 12 + 1;
+}
+function mLabel(base, offset) { return mNum(base, offset) + '月'; }
+function mRange(base, o1, o2) {
+  return (o2 !== undefined)
+    ? mLabel(base,o1) + '〜' + mLabel(base,o2)
+    : mLabel(base,o1) + '〜（通常料金）';
+}
+
+function buildPhaseHTML(title, sub, rows, total) {
+  let trs = rows.map(r => {
+    const note = r.note ? `<span class="pa-col-desc">${r.note}</span>` : '';
+    const calloutHtml = r.showCallout && R.callout
+      ? `<span class="pa-callout" style="margin-left:6px;">${R.callout}</span>` +
+        (R.discCall ? `<span class="pa-callout" style="margin-left:4px;">${R.discCall}</span>` : '')
+      : '';
+    const amt = (r.amount === 0) ? '0円' : fmt(r.amount);
+    return `<tr><td class="pa-col-label">${r.label}${calloutHtml}${note}</td><td class="pa-col-price">${amt}</td></tr>`;
+  }).join('');
+  const subHtml = sub ? `<span class="pa-section-sub">${sub}</span>` : '';
+  return `
+  <div class="pa-section-box" style="margin-bottom:4pt;">
+    <div class="pa-section-title"><span>${title}</span>${subHtml}</div>
+    <table class="pa-table">
+      <colgroup><col><col style="width:90px"></colgroup>
+      ${trs}
+      <tr class="pa-total-row">
+        <td class="pa-total-label">合　計</td>
+        <td class="pa-total-amt">${fmt(total)}</td>
+      </tr>
+    </table>
+  </div>`;
+}
+
+function generatePhases(R) {
+  const B    = R.pm;          // 初月引き落とし月(1-12)
+  const pl   = R.plan;
+  const sh   = R.sh;
+  const commBase = R.comm2;   // 割引後通信費（under40なし）
+  const u40  = pl==='comicomi' && document.getElementById('under40').checked;
+  const u40disc = 550;
+  // offset 1〜11: 割引あり、12〜: 割引なし
+  const commD = u40 ? commBase - u40disc : commBase; // discount期間中
+  const comm  = commD;   // alias（下位互換）
+  const prot = R.pm2monthly;  // 保証月額
+
+  // 割引吹き出しテキスト（でんき/光を分けて表示）
+  const denkiLabel = R.denkiType==='denki' ? 'でんき割 -1,100円'
+                   : R.denkiType==='hikari' ? '光割 -1,100円' : '';
+  R.discCall = (R.denki || R.aupay)
+    ? '割引：' + [denkiLabel, R.aupay ? 'auペイ -220円' : ''].filter(Boolean).join('　')
+    : '';
+
+  let phases = [];
+
+  // ─────────────────────────────────────
+  // コミコミプラン
+  // ─────────────────────────────────────
+  if (pl === 'comicomi') {
+
+    if (!sh) {
+      // ■ SIMのみ: 増量終了後 → (under40あり: 割引期間 + 終了後)
+      if(u40) {
+        phases.push({
+          title: mLabel(B,1)+'〜'+mLabel(B,11),
+          sub: '増量終了・UQサンキュー応援割適用中（-550円）',
+          rows: [{label:'通信費', amount:commD, showCallout:true}],
+          total: commD
+        });
+        phases.push({
+          title: mLabel(B,12)+'〜（割引終了後・通常料金）',
+          sub: 'UQサンキュー応援割終了',
+          rows: [{label:'通信費', amount:commBase, showCallout:true}],
+          total: commBase
+        });
+      } else {
+        phases.push({
+          title: mLabel(B,1) + '〜（通常料金）',
+          sub: '増量オプション終了後',
+          rows: [{label:'通信費', amount:comm, showCallout:true}],
+          total: comm
+        });
+      }
+
+    } else {
+      // ■ スマホ付き: 3フェーズ
+      // Phase2: B+1〜B+2（増量なし・保証あり）
+      phases.push({
+        title: mRange(B, 1, 2),
+        sub: '増量オプション終了／故障紛失サポートあり',
+        rows: [
+          {label:'通信費', amount:comm, showCallout:true},
+          {label:'　故障紛失サポート', amount:prot}
+        ],
+        total: comm + prot
+      });
+      // Phase3: B+3〜（増量なし・保証なし）
+      phases.push({
+        title: mLabel(B,3) + '〜（通常料金）',
+        sub: '故障紛失サポート終了',
+        rows: [{label:'通信費', amount:comm, showCallout:true}],
+        total: comm
+      });
+      // 39歳以下割引終了フェーズ
+      const u40 = document.getElementById('under40') &&
+                  document.getElementById('under40').checked;
+      const u40Amt = parseInt((document.getElementById('under40Amt')||{}).value)||0;
+      if (u40 && u40Amt > 0) {
+        phases.push({
+          title: mLabel(B,13) + '〜（1年割引終了後）',
+          sub: '割引なし通常料金',
+          rows: [{label:'通信費', amount:comm+u40Amt, showCallout:false}],
+          total: comm + u40Amt
+        });
+      }
+    }
+
+  // ─────────────────────────────────────
+  // トクトクプラン
+  // ─────────────────────────────────────
+  } else {
+
+    if (!sh) {
+      // ■ SIMのみ: 3フェーズ
+      // Phase2: B+1〜B+2（増量0円・ポンタ548円）
+      phases.push({
+        title: mRange(B, 1, 2),
+        rows: [
+          {label:'通信費', amount:comm, showCallout:true},
+          {label:'　増量オプション', amount:0, note:'無料期間'},
+          {label:'　ポンタパス', amount:548}
+        ],
+        total: comm + 548
+      });
+      // Phase3: B+3（廃止月 → ポンタ当月反映・増量翌月反映）
+      phases.push({
+        title: mLabel(B,3),
+        sub: '増量・ポンタパス廃止',
+        rows: [{label:'通信費', amount:comm, showCallout:true}],
+        total: comm
+      });
+
+
+    } else {
+      // ■ スマホ付き: 4フェーズ
+      // Phase2: B+1（増量0円・ポンタ548円・保証あり）
+      phases.push({
+        title: mLabel(B,1),
+        rows: [
+          {label:'通信費', amount:comm, showCallout:true},
+          {label:'　増量オプション', amount:0, note:'無料期間'},
+          {label:'　ポンタパス', amount:548},
+          {label:'　故障紛失サポート', amount:prot}
+        ],
+        total: comm + 548 + prot
+      });
+      // Phase3: B+2（増量0円・ポンタ548円・保証なし）
+      phases.push({
+        title: mLabel(B,2),
+        sub: '故障紛失サポート終了',
+        rows: [
+          {label:'通信費', amount:comm, showCallout:true},
+          {label:'　増量オプション', amount:0, note:'無料期間'},
+          {label:'　ポンタパス', amount:548}
+        ],
+        total: comm + 548
+      });
+      // Phase4: B+3（増量・ポンタ廃止）
+      phases.push({
+        title: mLabel(B,3),
+        sub: '増量・ポンタパス廃止',
+        rows: [{label:'通信費', amount:comm, showCallout:true}],
+        total: comm
+      });
+
+    }
+  }
+
+  return phases.map(p => buildPhaseHTML(p.title, p.sub||'', p.rows, p.total)).join('');
+}
+
+function buildCancelSection() {
+  const pl = R.plan, sh = R.sh;
+  const planName = pl === 'comicomi' ? 'コミコミプラン' : 'トクトクプラン';
+  const devName  = sh ? '端末付き' : 'SIMのみ';
+
+  let items = [];
+  if (pl === 'comicomi') {
+    items.push({ name: '増量オプション', month: '26年4月', period: '4/1〜4/30の間に外してください' });
+    if (sh) items.push({ name: 'スマホ保証（故障紛失サポート）', month: '26年5月', period: '5/1〜5/30の間に外してください' });
+  } else {
+    if (sh) items.push({ name: 'スマホ保証（故障紛失サポート）', month: '26年5月', period: '5/1〜5/30の間に外してください' });
+    items.push({ name: '増量オプション', month: '26年7月', period: '7/1〜7/30の間に外してください' });
+    items.push({ name: 'ポンタパス',     month: '26年7月', period: '7/1〜7/30の間に外してください' });
+  }
+
+  const rows = items.map(it => `
+    <tr>
+      <td class="ca-td-name">${it.name}</td>
+      <td class="ca-td-month">${it.month}</td>
+      <td class="ca-td-period">${it.period}</td>
+    </tr>`).join('');
+
+  document.getElementById('cancelContent').innerHTML = `
+    <div class="ca-page-title">外すオプション</div>
+    <div class="ca-plan-label">${planName}　${devName}</div>
+    <table class="ca-table">
+      <thead>
+        <tr>
+          <th class="ca-th">オプション名</th>
+          <th class="ca-th">外す月</th>
+          <th class="ca-th">解約期限</th>
+        </tr>
+      </thead>
+      <tbody>${rows}</tbody>
+    </table>
+    <div class="ca-note">※ My UQ mobileよりお手続きください。期間外に解約すると月額が発生する場合があります。</div>
+  `;
+  document.getElementById('cancelSection').classList.remove('hidden');
+}
+
+</script>
+</body>
+</html>
